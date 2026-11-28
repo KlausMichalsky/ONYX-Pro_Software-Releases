@@ -1,10 +1,12 @@
 # ONYX-Pro Software Releases
 
-Official Raspberry Pi software releases for the ONYX-Pro robotic chess system.
+Official Raspberry Pi software releases for **ONYX-Pro**, a DIY autonomous chess robot powered by the Stockfish chess engine.
 
-ONYX-Pro is an integrated robotic chess platform combining custom mechanical design, dedicated electronics, embedded firmware and Raspberry Pi software.
+ONYX-Pro is a complete robotic chess system combining a precision SCARA robotic arm, custom electronics, RP2040-based closed-loop motion control, magnetic chess piece detection and intelligent software.
 
-This repository provides the official software images and binary packages specifically developed for the ONYX-Pro system.
+The Raspberry Pi software manages the chess engine, chess game logic, board sensor detection and communication with the RP2040 motion controller, enabling fully autonomous gameplay on a physical chessboard.
+
+This repository provides the official ONYX-Pro Raspberry Pi software releases, including ready-to-use system images and downloadable software packages.
 
 ## Downloads
 

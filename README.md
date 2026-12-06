@@ -1,4 +1,4 @@
-# ONYX-Pro Software Releases
+# 💫 ONYX-Pro Software Releases
 
 Official Raspberry Pi software releases for **ONYX-Pro**, a DIY autonomous chess robot powered by the Stockfish chess engine.
 
